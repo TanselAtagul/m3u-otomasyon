@@ -24,6 +24,8 @@ https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 group-title="2. Haber",A Haber (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+#EXTINF:-1 group-title="2. Haber",A Para (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 group-title="2. Haber",Bloomberg HT (720p)
 https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8
 #EXTINF:-1 group-title="2. Haber",CNN Turk (1080p)
@@ -196,7 +198,7 @@ https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
 https://live.acwugtv.com/hls/stream.m3u8
 #EXTINF:-1 group-title="7. Müzik",AFN TV (720p)
 https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
-#EXTINF:-1 group-title="7. Müzik",AMC (Afghanistan) (1080p)
+#EXTINF:-1 group-title="7. Müzik",AMC (1080p)
 https://amchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="7. Müzik",AMusic Channel (720p)
 http://mn-nl.mncdn.com/amusictv/amusicsrt.stream/playlist.m3u8
@@ -560,8 +562,8 @@ https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 https://stream.cmctv.hr:49998/kit/live.m3u8
 #EXTINF:-1 group-title="7. Müzik",Klara (720p)
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
-#EXTINF:-1 group-title="7. Müzik",KpopTV Play (576p)
-https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
+#EXTINF:-1 group-title="7. Müzik",KpopTV Play (720p)
+https://live.kpoptv.top/cdn/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Kral Pop TV (720p)
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",Kronehit (1080p)
@@ -600,8 +602,8 @@ https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
 https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",La-X (720p)
 https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
-#EXTINF:-1 group-title="7. Müzik",LaPuraCrema Television
-https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8
+#EXTINF:-1 group-title="7. Müzik",LaPuraCrema Television (1080p)
+https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",LaXitosa Panama (360p) [Not 24/7]
 https://stmvideo2.livecastv.com/lax953/lax953/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",Lamore Rock Show WebTV (720p)
