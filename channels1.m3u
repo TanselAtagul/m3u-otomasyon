@@ -436,6 +436,8 @@ https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
 https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",ETV Music (1080p)
 https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
+#EXTINF:-1 group-title="7. Müzik",El Sol Network TV
+https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 #EXTINF:-1 group-title="7. Müzik",Epic Music Digital (1080p)
 https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",Eska Rock TV (1080p)
@@ -460,8 +462,6 @@ https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",Farra Play (576p)
 https://stream.farra.com.py/live/farra_low.m3u8
-#EXTINF:-1 group-title="7. Müzik",Fiesta TV
-https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
 #EXTINF:-1 group-title="7. Müzik",Finest TV (288p) [Not 24/7]
 https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 group-title="7. Müzik",First Music Channel (1080p)
@@ -600,8 +600,6 @@ https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
 https://eu1.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",La Granja TV (1080p)
 https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
-#EXTINF:-1 group-title="7. Müzik",La Hermandad Salsera (1080p) [Not 24/7]
-https://streamlov.alsolnet.com/hermandadsalsera/live/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",La Kalle (1080p)
 http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",La Que Buena Atlanta
@@ -704,6 +702,8 @@ http://54.36.110.140/live3/live3.m3u8
 https://hdbox.chunklistv.com/live?stream=megabox
 #EXTINF:-1 group-title="7. Müzik",Melody (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="7. Müzik",Memorias del Corazon (1080p)
+http://190.60.41.52:25000/play/a051/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Messatida TV (720p)
 https://rtmp.streams.ovh:8081/mtv/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Metaleitor TV
@@ -966,6 +966,8 @@ https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 #EXTINF:-1 group-title="7. Müzik",Radiola TV (1080p)
 http://158.172.217.18:8000/play/a01k/index.m3u8
+#EXTINF:-1 group-title="7. Müzik",Radionica (720p)
+https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",Raj Musix Kannada (576p)
 https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Raj Musix Malayalam (576p)
