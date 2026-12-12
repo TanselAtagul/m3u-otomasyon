@@ -338,8 +338,6 @@ http://23.237.104.106:8080/USA_CMT/index.m3u8
 https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8
 #EXTINF:-1 group-title="7. Müzik",CTV (India) (1080p)
 https://stream.ottlive.co.in/ctv/index.m3u8
-#EXTINF:-1 group-title="7. Müzik",Cadena Elite (720p) [Not 24/7]
-https://cloudvideo.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",California Music Channel (1080p)
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",Canal 3 KMK TV (720p)
@@ -600,8 +598,6 @@ https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
 https://eu1.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",La Granja TV (1080p)
 https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
-#EXTINF:-1 group-title="7. Müzik",La Kalle (1080p)
-http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",La Que Buena Atlanta
 https://streamyes.alsolnet.com/quebuenaatlanta/live/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",La Top 102.9 (720p)
@@ -1184,6 +1180,8 @@ https://bss1.neterra.tv/thevoice/thevoice.m3u8
 https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 #EXTINF:-1 group-title="7. Müzik",Tiankov Orient Folk (576p)
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
+#EXTINF:-1 group-title="7. Müzik",Tito TV (720p)
+https://cloud.tvomix.com/TITOTV/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Tjil TV (720p)
 https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8
 #EXTINF:-1 group-title="7. Müzik",Top Latino TV
