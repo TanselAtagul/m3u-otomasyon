@@ -35,7 +35,7 @@ http://192.168.1.9:4022/udp/225.1.2.74:30120
 #EXTINF:-1 group-title="2. Haber",Bloomberg (HD 8Mbps)
 http://192.168.1.9:4022/udp/225.1.2.91:30120
 #EXTINF:-1 group-title="2. Haber",Bloomberg HT (720p)
-https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
 #EXTINF:-1 group-title="2. Haber",CNN Turk (1080p)
 http://85.117.61.84/cnnturk/index.m3u8
 #EXTINF:-1 group-title="2. Haber",DHA (720p) [Not 24/7]
@@ -82,8 +82,8 @@ https://live.SPORtstv.com.tr/hls/low/SPORtstv_hd/index.m3u8
 https://tjktv-live.tjk.org/tjktv.m3u8
 #EXTINF:-1 group-title="3. Spor",TJK TV 2 (1080p) [Not 24/7]
 https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
-#EXTINF:-1 group-title="3. Spor",TRT Spor (720p)
-https://corestream.siteyaptim.live/trt-spor/index.m3u8
+#EXTINF:-1 group-title="3. Spor",TRT Spor (1440p) [Geo-blocked]
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="3. Spor",TRT Spor Yildiz (1440p) [Geo-blocked]
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 group-title="3. Spor",Tivibu Spor (1080p)
@@ -94,8 +94,6 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
 #EXTINF:-1 group-title="4. Sinema & Dizi",Movie Music by Stingray (1080p)
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="4. Sinema & Dizi",MovieSmart Turk (576p)
-http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174
 #EXTINF:-1 group-title="4. Sinema & Dizi",Moviesmart Türk HD
 https://ds.ayakkabiparti.lol/mvturk/index.m3u8
 #EXTINF:-1 group-title="4. Sinema & Dizi",SiNEMA 1
@@ -134,12 +132,6 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/d
 http://192.168.1.9:4022/udp/225.1.2.223:30120
 #EXTINF:-1 group-title="5. Belgesel",Discovery Channel (HD 8Mbps)
 http://192.168.1.9:4022/udp/225.1.1.238:30120
-#EXTINF:-1 group-title="5. Belgesel",GZT (1080p)
-https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
-#EXTINF:-1 group-title="5. Belgesel",National Geographic Wild (Turkiye) (1080p) [Geo-blocked]
-https://saran-live.ercdn.net/natgeowild/index.m3u8
-#EXTINF:-1 group-title="5. Belgesel",TGRT Belgesel (576p) [Not 24/7]
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
 #EXTINF:-1 group-title="5. Belgesel",TLC
 http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/6915/index.m3u8
 #EXTINF:-1 group-title="5. Belgesel",TRT Belgesel (720p)
@@ -480,12 +472,6 @@ https://folxsloapp.b-cdn.net/1080p/index.m3u8
 https://streamunoapp.com:3553/live/cromtvlive.m3u8
 #EXTINF:-1 group-title="7. Müzik",Fun Vision (1080p)
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
-#EXTINF:-1 group-title="7. Müzik",GEM 24B
-https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
-#EXTINF:-1 group-title="7. Müzik",GEM Mifa
-https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202
-#EXTINF:-1 group-title="7. Müzik",GEM Mifa +
-https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202
 #EXTINF:-1 group-title="7. Müzik",GMTV (1080p)
 https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
 #EXTINF:-1 group-title="7. Müzik",GO TV (720p)
@@ -575,7 +561,7 @@ https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.ism
 #EXTINF:-1 group-title="7. Müzik",KpopTV Play (720p)
 https://live.kpoptv.top/cdn/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Kral Pop TV (720p)
-https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 #EXTINF:-1 group-title="7. Müzik",Kronehit (1080p)
 https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",Kuriakos Music (1080p)
