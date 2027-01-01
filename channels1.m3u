@@ -126,6 +126,8 @@ https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://apx-me.com:8880/live/liv
 https://m3u8-proxy-1-urh0.onrender.com/proxy?url=http://apx-me.com:8880/live/live:persian_share/Hs6guU9ziF/49293.m3u8
 #EXTINF:-1 group-title="5. Belgesel",Animal Planet (HD 8Mbps)
 http://192.168.1.9:4022/udp/225.1.1.231:30120
+#EXTINF:-1 group-title="5. Belgesel",BBC Earth Turkiye
+https://one.st23.lol/hls/bbc/index.m3u8
 #EXTINF:-1 group-title="5. Belgesel",CNBC-e (1080p)
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 group-title="5. Belgesel",DMAX (Turkiye) (1080p)
@@ -140,8 +142,8 @@ http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/6915/index.m3u8
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="6. Çocuk",BabyTV Turkiye [Geo-blocked]
 https://saran-live.ercdn.net/babytv/index.m3u8
-#EXTINF:-1 group-title="6. Çocuk",Cartoon Network (Turkiye)
-http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 group-title="6. Çocuk",Cartoon Network (Turkiye) (1080p)
+https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8
 #EXTINF:-1 group-title="6. Çocuk",Cartoonito (HD 8Mbps)
 http://192.168.1.9:4022/udp/225.1.1.138:30120
 #EXTINF:-1 group-title="6. Çocuk",Disney Jr. (Turkiye) (1080p) [Geo-blocked]
@@ -722,8 +724,6 @@ http://88.212.15.50/live/mb_classic/index.m3u8
 http://88.212.15.50/live/mb_dance/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Music Box Hits
 http://88.212.15.50/live/mb_hits/index.m3u8
-#EXTINF:-1 group-title="7. Müzik",Music Box SD (720p)
-http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 #EXTINF:-1 group-title="7. Müzik",Music Box Sexy
 http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Music Channel SD (576i)
@@ -1140,7 +1140,7 @@ http://190.61.55.34:2401/play/a06t/index.m3u8
 https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 group-title="7. Müzik",Tequila Music TV
 https://stream.tequilamusic.net/hls/tequila_tv.m3u8
-#EXTINF:-1 group-title="7. Müzik",Tezaur TV (576i)
+#EXTINF:-1 group-title="7. Müzik",Tezaur TV (Moldova) (576i)
 https://tezaurtv.md/stream/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",That's 70s (720p)
 https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
@@ -1260,8 +1260,6 @@ https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16384af4a3c8146a7b049c32/in
 https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",Vijay Takkar APAC (1080p)
 https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
-#EXTINF:-1 group-title="7. Müzik",Vinh Long TV 5 (720p)
-https://dethich.pw/thvl5/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Vision Beats (720p)
 http://a-edge.bliscdn.com/Visionbeats/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Vision Television (720p)
