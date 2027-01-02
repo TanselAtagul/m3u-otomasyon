@@ -134,8 +134,12 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 group-title="5. Belgesel",Discovery Asia (HD 8Mbps)
 http://192.168.1.9:4022/udp/225.1.2.223:30120
-#EXTINF:-1 group-title="5. Belgesel",Discovery Channel (HD 8Mbps)
-http://192.168.1.9:4022/udp/225.1.1.238:30120
+#EXTINF:-1 group-title="5. Belgesel",Discovery Channel (Turkiye)
+https://one.st23.lol/hls/discovery/index.m3u8
+#EXTINF:-1 group-title="5. Belgesel",National Geographic (Turkiye)
+https://one.st23.lol/hls/natgeo/index.m3u8
+#EXTINF:-1 group-title="5. Belgesel",National Geographic Wild (Turkiye)
+https://one.st23.lol/hls/natgeowild/index.m3u8
 #EXTINF:-1 group-title="5. Belgesel",TLC
 http://c3921155.edmonst.net/iptv/DVHP2VB5QXL7UC/6915/index.m3u8
 #EXTINF:-1 group-title="5. Belgesel",TRT Belgesel (720p)
@@ -560,10 +564,6 @@ https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
 http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",LIVExLIVE (1080p)
 https://livestream.liveone.com/lc1/p1.m3u8
-#EXTINF:-1 group-title="7. Müzik",LRT Klasika (1080p)
-https://stream-live.lrt.lt/klasika/master.m3u8
-#EXTINF:-1 group-title="7. Müzik",LRT Opus (1080p)
-https://stream-live.lrt.lt/opus/master.m3u8
 #EXTINF:-1 group-title="7. Müzik",La 100 (1080p)
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 #EXTINF:-1 group-title="7. Müzik",La 98.1 TV (720p) [Not 24/7]
@@ -608,8 +608,6 @@ https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
 https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",M-1 (480p)
 https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8
-#EXTINF:-1 group-title="7. Müzik",M1 (Ukraine) (1080p)
-http://dtv.vol.net.ua/M1-HD/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",M6 Music (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",MBC America (1080p)
@@ -634,6 +632,8 @@ https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
 https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8
 #EXTINF:-1 group-title="7. Müzik",MTV Biggest Pop LatAm (1080p)
 https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
+#EXTINF:-1 group-title="7. Müzik",MTV Classic (480p)
+http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",MTV Classic BR (720p)
 https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
 #EXTINF:-1 group-title="7. Müzik",MTV Classic CA (720p)
@@ -662,8 +662,6 @@ https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
 #EXTINF:-1 group-title="7. Müzik",Makao TV (1080i)
 https://live.obslivestream.com/makaomux/index.m3u8
-#EXTINF:-1 group-title="7. Müzik",Marina TV (1080p)
-https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Mas Network Television (720p)
 https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
 #EXTINF:-1 group-title="7. Müzik",Mas23 TV
